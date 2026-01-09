@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>나이스 출결 자동 입력</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+    <h1>나이스 출결 자동 입력</h1>
+
+    <div class="button-group">
+      <button id="prepareBtn" class="btn btn-warning" style="width: 100%;">실행하기</button>
+    </div>
+
+    <div class="button-group" style="margin-top: 1rem; padding-top: 1rem; border-top: 2px solid #ddd;">
+      <button id="printDataBtn" class="btn btn-success" style="width: 100%;">📤 데이터 출력</button>
+    </div>
+
+    <div class="button-group" style="margin-top: 1rem; padding-top: 1rem; border-top: 2px solid #ddd;">
+      <button id="autoExtractBtn" class="btn btn-info" style="width: 100%;">🔍 현재 페이지 데이터 자동 추출</button>
+    </div>
+
+    <div class="info-box">
+      <small>
+        🔧 <strong>실행하기</strong>: "연속입력(결석)" 라디오 버튼을 클릭하고 자동 일괄 입력을 실행합니다<br>
+        📤 <strong>데이터 출력</strong>: Chrome LocalStorage에 저장된 출결 데이터를 콘솔에 출력합니다<br>
+        🔍 <strong>자동 추출</strong>: 현재 페이지의 캘린더 데이터를 자동으로 추출합니다
+      </small>
+    </div>
+
+    <div id="statusMessage" class="status-message"></div>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
